@@ -1,0 +1,128 @@
+[
+  {
+    "id": "RC1",
+    "name": "Construct–Phenomenon Gap",
+    "subtitle": "Representation Problem",
+    "formal_expression": "do(X̃_i = x) ≢ do(X_i^* = x); X_obs ≠ X*, Y_obs ≠ Y*",
+    "description": "Psychological constructs are theoretical abstractions that only imperfectly map onto the underlying causal states. This gap operates through two mechanisms: (i) construct–operationalization mismatch, where the manipulated or measured variables do not correspond to the theoretical targets, and (ii) operationalization–measurement mismatch, where even appropriate operationalizations are observed with error.",
+    "notation": "X_i^* and Y_i^* denote the true latent construct and outcome. X̃_i denotes the operationalized intervention variable. X_obs and Y_obs denote the observed proxies. do(·) is the intervention operator. ≢ denotes non-equivalence of interventions.",
+    "type": "root"
+  },
+  {
+    "id": "RC2",
+    "name": "Ontological Non-Manipulability",
+    "subtitle": "Intervention Primitive",
+    "formal_expression": "∄ intervention guaranteeing do(X_i^* = x) with other causes fixed",
+    "description": "Some psychological and social constructs do not correspond to states that can be cleanly and independently set, even in principle. Stable personality traits, deeply internalized preferences, or long-run identity structures are emergent properties of complex systems. Feasible interventions may influence these constructs only indirectly or jointly with other mechanisms, rather than setting them to precise levels.",
+    "notation": "X_i^* denotes the target construct. do(X_i^* = x) denotes an isolated intervention setting the construct to level x. The challenge is that no such isolated intervention exists for certain constructs.",
+
+    "type": "root"
+  },
+  {
+    "id": "RC3",
+    "name": "Feasibility Constraints",
+    "subtitle": "Resources, Ethics, and Logistics",
+    "formal_expression": "S ≠ P; imperfect implementation of do(X_i^* = x)",
+    "description": "Ethical, resource, and logistical constraints limit what researchers can manipulate, assign, and observe at scale. Even when an isolated intervention exists in principle, researchers may be unable to implement it universally, randomize treatment, or observe the full target population. This operates through imperfect manipulability, violation of random assignment, and incomplete population observability.",
+    "notation": "S denotes the realized sample. P denotes the full target population. S ≠ P indicates that only a subset of the population is observed, introducing sampling uncertainty and potential selection distortions.",
+
+    "type": "root"
+  },
+  {
+    "id": "RC4",
+    "name": "Interference & Spillovers",
+    "subtitle": "Interaction Problem",
+    "formal_expression": "Y_i(X) ≠ Y_i(X_i)",
+    "description": "Individuals are embedded in social, organizational, and economic systems, so one unit's treatment can affect another's outcome. When interference is present, the individual-level potential outcome Y_i(x) is no longer sufficient to characterize the causal structure, and the average causal effect may be ill-defined or policy-irrelevant without additional structure.",
+    "notation": "Y_i(X) denotes the potential outcome for unit i as a function of the full treatment vector X across all units. Y_i(X_i) denotes the potential outcome depending only on unit i's own treatment. The inequality indicates SUTVA violation.",
+
+    "type": "root"
+  },
+  {
+    "id": "RC5",
+    "name": "Structural Instability",
+    "subtitle": "Behavioral and Environmental Drift",
+    "formal_expression": "Y_{i,t}(x) ≠ Y_{i,t'}(x)",
+    "description": "Causal relationships shift over time because individuals learn, expectations adjust, norms evolve, and organizations strategically respond. An effect estimated at time t may not persist at deployment time t', so the originally identified β may no longer characterize the causal impact over the policy-relevant horizon.",
+    "notation": "Y_{i,t}(x) denotes the potential outcome for unit i at time t under treatment x. t' − t is the policy-relevant time horizon. The inequality indicates that the potential outcome mapping drifts between estimation and deployment.",
+
+    "type": "root"
+  },
+  {
+    "id": "RC6",
+    "name": "Bounded Scientific Cognition",
+    "subtitle": "Epistemic Limitation",
+    "formal_expression": "f_0 ∉ F_analyst",
+    "description": "Analysts are cognitively bounded agents who must simplify complex behavioral systems to study them. They rely on reduced state representations, coarse constructs, and tractable models. Even with abundant data and well-defined interventions, the analyst's restricted model class may exclude the true data-generating process, leading to model misspecification.",
+    "notation": "f_0 denotes the true causal data-generating function. F_analyst denotes the class of models accessible to the analyst. f_0 ∉ F_analyst indicates that the true model lies outside the analyst's search space.",
+  
+    "type": "root"
+  },
+
+  {
+  "id": "DC1",
+  "name": "Methodological Paradox of Directional Hypothesis Testing",
+  "subtitle": "Meehl's Observational Hurdle Problem",
+  "formal_expression": "P(sign(\\hat{\\beta}) = sign(\\beta) | n \\uparrow) \\uparrow in weakly specified directional tests",
+  "description": "In behavioral sciences, theories often generate only directional predictions rather than sharp quantitative restrictions. As sample size or measurement precision increases, the probability of obtaining statistically significant results consistent with the predicted direction can rise even when theoretical guidance about magnitude is weak. Within the causal pipeline framework, this phenomenon emerges downstream from the construct–phenomenon gap and bounded scientific cognition, and is amplified in causally dense environments where many small associations exist.",
+  "notation": "\\beta denotes the true causal effect and \\hat{\\beta} its estimate. n denotes sample size. sign(\\cdot) is the sign operator. The probability expression captures that larger samples increase the chance of directional confirmation when theories are weakly specified.",
+  "type": "downstream",
+  "citation": [
+    {
+      "label": "Meehl, 1967",
+      "full": "Meehl, Paul E. Theory-testing in psychology and physics: A methodological paradox. Philosophy of Science 34(2):103-115, 1967.",
+      "url": "https://meehl.umn.edu/sites/meehl.umn.edu/files/files/074theorytestingparadox.pdf"
+    }
+  ]
+},
+{
+  "id": "DC2",
+  "name": "Loose Derivation Chain",
+  "subtitle": "Implicit Auxiliary Assumptions",
+  "formal_expression": "f_0 \\not\\equiv \\tilde f \\quad \\text{due to omitted auxiliary premises in the theory → observation mapping}",
+  "description": "In behavioral research, the inferential chain linking theoretical premises to observable implications is often not deductively tight. Researchers frequently rely on implicit or weakly justified auxiliary assumptions when moving from constructs to operationalizations and observed outcomes. As a result, empirical tests may appear to evaluate a focal theory while in fact depending on unstated bridging assumptions. Within the causal pipeline framework, loose derivation chains arise downstream of the construct–phenomenon gap (RC1), which necessitates indirect mappings between theory and measurement, and bounded scientific cognition (RC6), which limits the analyst’s ability to fully articulate and test all required premises.",
+  "notation": "f_0 denotes the true data-generating process and \\tilde f the maintained empirical model. The mismatch reflects omitted or misspecified auxiliary assumptions linking theoretical constructs to observable variables.",
+  "type": "downstream",
+  "citation": [
+    {
+      "label": "Meehl (1990)",
+      "full": "Meehl, Paul E. Why Summaries of Research on Psychological Theories are Often Uninterpretable. Psychological Reports 66:195–244, 1990."
+    }
+  ]
+},
+{
+  "id": "DC3",
+  "name": "Problematic Auxiliary Theories",
+  "subtitle": "Joint Auxiliary Fragility",
+  "formal_expression": "P(\\text{substantive theory}) \\times \\prod_{k=1}^{K} P(A_k) \\downarrow \\text{ as } K \\uparrow",
+  "description": "Empirical tests in behavioral research often rely on multiple explicitly stated auxiliary assumptions linking theoretical constructs to operationalizations and observed outcomes. Even when each auxiliary theory is individually plausible, the joint probability that all required assumptions hold can be substantially lower than the prior plausibility of the substantive theory being tested. Within the causal pipeline framework, this problem arises downstream of the construct–phenomenon gap (RC1), which necessitates indirect mappings between theory and measurement, and bounded scientific cognition (RC6), which encourages layered modeling with multiple maintained assumptions.",
+  "notation": "A_k denotes the k-th auxiliary assumption required to connect the substantive theory to observables. K is the number of auxiliary assumptions. The product term represents the joint plausibility of the full derivation chain. A decline in the product reflects growing fragility of empirical tests as auxiliary layers accumulate.",
+  "type": "downstream",
+  "citation": [
+    {
+      "label": "Meehl (1990)",
+      "full": "Meehl, Paul E. Why Summaries of Research on Psychological Theories are Often Uninterpretable. Psychological Reports 66:195–244, 1990."
+    }
+  ]
+},
+{
+  "id": "DC4",
+  "name": "Problematic Ceteris Paribus Clause",
+  "subtitle": "Hidden Opposing Effects",
+  "formal_expression": "E[Y_i(1) - Y_i(0)] > 0 \\;\\not\\Rightarrow\\; Y_i(1) - Y_i(0) \\ge 0 \\;\\forall i",
+  "description": "Empirical tests in behavioral research often rely on a tacit ceteris paribus assumption that uncontrolled factors do not systematically generate effects opposing the predicted causal direction. In heterogeneous populations, however, the treatment may induce countervailing responses in meaningful subgroups even when the average effect aligns with the theory. As a result, statistically significant average relationships can mask structured opposition across units. Within the causal pipeline framework, this problem arises downstream primarily from structural instability and heterogeneity (RC5) and secondarily from the construct–phenomenon gap (RC1), and is amplified in causally dense environments.",
+  "notation": "Y_i(1) and Y_i(0) denote unit-level potential outcomes. The expression shows that a positive average treatment effect does not imply uniformly positive individual effects. Heterogeneity in treatment responses creates the ceteris paribus fragility.",
+  "type": "downstream",
+  "citation": [
+    {
+      "label": "Meehl (1990)",
+      "full": "Meehl, Paul E. Why Summaries of Research on Psychological Theories are Often Uninterpretable. Psychological Reports 66:195–244, 1990."
+    }
+  ]
+}
+
+
+
+  
+]
+ 

@@ -1,0 +1,11 @@
+[
+  { "from": "COND1", "to": "RC1" },
+  { "from": "COND4", "to": "RC1" },
+  { "from": "COND2", "to": "RC2" },
+  { "from": "COND2", "to": "RC3" },
+  { "from": "COND3", "to": "RC3" },
+  { "from": "COND6", "to": "RC3" },
+  { "from": "COND5", "to": "RC4" },
+  { "from": "COND7", "to": "RC5" },
+  { "from": "COND8", "to": "RC6" }
+]

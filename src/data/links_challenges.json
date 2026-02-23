@@ -1,0 +1,52 @@
+[
+  {
+    "from": "RC1",
+    "to": "DC1",
+    "mechanism": "Imperfect construct mappings weaken quantitative predictions, encouraging directional tests."
+  },
+  {
+    "from": "RC6",
+    "to": "DC1",
+    "mechanism": "Limited model specification capacity favors vague, sign-only hypotheses."
+  },
+  {
+    "from": "RC1",
+    "to": "DC2",
+    "mechanism": "Indirect construct–measurement links require additional unstated bridging assumptions."
+  },
+  {
+    "from": "RC6",
+    "to": "DC2",
+    "mechanism": "Cognitive limits prevent full articulation of the theory–observation chain."
+  },
+  {
+    "from": "RC1",
+    "to": "DC3",
+    "mechanism": "Construct gaps necessitate multiple explicit auxiliary assumptions."
+  },
+  {
+    "from": "RC6",
+    "to": "DC3",
+    "mechanism": "Model simplification increases reliance on layered auxiliary premises."
+  },
+  {
+    "from": "RC1",
+    "to": "DC4",
+    "mechanism": "Measurement and construct noise masks subgroup-specific opposing effects."
+  },
+  {
+    "from": "RC5",
+    "to": "DC4",
+    "mechanism": "Behavioral drift generates heterogeneous responses that violate ceteris paribus."
+  },
+  {
+    "from": "RC3",
+    "to": "DC5",
+    "mechanism": "Implementation frictions introduce protocol deviations and observer effects."
+  },
+  {
+    "from": "RC6",
+    "to": "DC5",
+    "mechanism": "Human judgment limits prevent perfectly standardized execution and coding."
+  }
+]

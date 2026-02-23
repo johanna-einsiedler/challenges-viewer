@@ -1,0 +1,58 @@
+[
+  {
+    "id": "COND1",
+    "name": "Well-defined intervention & outcome",
+    "formal_expression": "X_i^*, Y_i^*",
+    "description": "The treatment construct corresponds to a real underlying causal state X* that admits a coherent intervention target, and the outcome Y* is a well-defined behavioral or psychological quantity whose potential outcomes are meaningfully specified.",
+    "notation": "X_i^* denotes the true latent construct for unit i. Y_i^* denotes the true outcome quantity for unit i. The subscript i indexes units in the target population."
+  },
+  {
+    "id": "COND2",
+    "name": "Perfect Manipulability",
+    "formal_expression": "do(X_i^* = x)",
+    "description": "The researcher can implement isolated interventions that change the construct to any desired level without affecting other causal determinants of Y.",
+    "notation": "do(X_i^* = x) denotes an intervention that sets the true construct for unit i to level x, using the do-operator from the causal inference framework."
+  },
+  {
+    "id": "COND3",
+    "name": "Random Assignment",
+    "formal_expression": "X_i ⊥ {Y_i(0), Y_i(1)}",
+    "description": "Treatment is randomly assigned and perfectly implemented at the population level, ensuring statistical independence between treatment assignment and potential outcomes.",
+    "notation": "X_i denotes the assigned treatment level for unit i. Y_i(0) and Y_i(1) are the potential outcomes under control and treatment respectively. ⊥ denotes statistical independence."
+  },
+  {
+    "id": "COND4",
+    "name": "Perfect Measurement",
+    "formal_expression": "X_obs = X*, Y_obs = Y*",
+    "description": "The observed variables equal their true counterparts without error, so that measurement introduces no distortion or attenuation.",
+    "notation": "X_obs and Y_obs denote the observed (measured) treatment and outcome. X* and Y* denote their true latent counterparts."
+  },
+  {
+    "id": "COND5",
+    "name": "No Interference (SUTVA)",
+    "formal_expression": "Y_i(X_i) = Y_i(X)",
+    "description": "Each unit's potential outcomes depend only on its own treatment level, ruling out peer effects, spillovers, and general equilibrium responses.",
+    "notation": "Y_i(X_i) denotes the potential outcome as a function of unit i's own treatment only. X (bold) denotes the full treatment vector across all units in the population."
+  },
+  {
+    "id": "COND6",
+    "name": "Population Observability",
+    "formal_expression": "S = P",
+    "description": "The realized sample equals the full target population, so there is no sampling variability, selection bias, or external validity concern.",
+    "notation": "S denotes the realized sample. P denotes the full target population."
+  },
+  {
+    "id": "COND7",
+    "name": "Structural Stability",
+    "formal_expression": "Y_{i,t}(x) = Y_{i,t'}(x)",
+    "description": "The potential outcome mapping is invariant over the policy-relevant time horizon, so the causal effect does not drift due to behavioral adaptation, norm change, or equilibrium responses.",
+    "notation": "t indexes time. Y_{i,t}(x) denotes the potential outcome for unit i at time t under treatment x. t' − t denotes the policy-relevant time horizon over which stability is required."
+  },
+  {
+    "id": "COND8",
+    "name": "Perfect Model Discovery & Inference",
+    "formal_expression": "f_0 ∈ F_analyst",
+    "description": "The analyst's model class contains the true data-generating process, ensuring correct specification of the causal structure and error-free reasoning over the system.",
+    "notation": "f_0 denotes the true causal data-generating function. F_analyst denotes the class of models accessible to the analyst."
+  }
+]

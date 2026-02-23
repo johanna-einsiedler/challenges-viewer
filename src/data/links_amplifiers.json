@@ -1,0 +1,7 @@
+[
+  { "from": "AMP1", "to": "RC1", "mechanism": "Harder construct isolation" },
+  { "from": "AMP1", "to": "RC3", "mechanism": "Higher precision requirements" },
+  { "from": "AMP1", "to": "RC5", "mechanism": "More dynamic adaptation" },
+  { "from": "AMP2", "to": "RC4", "mechanism": "Endogenous cross-unit feedback" },
+  { "from": "AMP2", "to": "RC5", "mechanism": "Self-reinforcing temporal drift" }
+]

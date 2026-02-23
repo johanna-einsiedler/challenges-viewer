@@ -1,0 +1,21 @@
+[
+  {
+    "id": "AMP1",
+    "name": "High Causal Density",
+    "formal_expression": "Y_i = f(X_i, Z_{1i}, Z_{2i}, ..., Z_{ki}) where k is large",
+    "description": "Behavioral outcomes are influenced by many distinct determinants. While not inherently problematic under ideal conditions, dense causal environments amplify several root challenges: they make it harder to isolate the focal construct (RC1), raise data and design requirements for precise estimation (RC3), and increase the likelihood of behavioral and equilibrium responses over policy-relevant horizons (RC5).",
+    "notation": "Z_{1i}, ..., Z_{ki} denote the many other causal determinants of Y for unit i. k indexes the number of distinct causes, which is large in dense causal environments.",
+    "citation": "Manzi, J. (2012). Uncontrolled: The Surprising Payoff of Trial-and-Error for Business, Politics, and Society. Basic Books.",
+    "type": "amplifier"
+  },
+  {
+    "id": "AMP2",
+    "name": "Feedback Loops and Autocatalytic Dynamics",
+    "formal_expression": "X_{i,t+1} = g(X_{i,t}, Y_{i,t}), \\quad Y_{i,t} = f(X_{i,t}, S_{i,t})",
+    "description": "Behavioral and social systems often contain feedback loops in which outcomes feed back into future states of the system. Such autocatalytic dynamics can generate path dependence, equilibrium shifts, and endogenous amplification of small shocks. While compatible with identification under ideal conditions, feedback structures magnify several root challenges: they intensify interference across units (RC4), increase the likelihood of structural drift over policy-relevant horizons (RC5), and exacerbate treatment effect heterogeneity in practice. As a result, effects estimated in static settings may extrapolate poorly when policies are deployed in dynamically coupled systems.",
+    "notation": "X_{i,t} and Y_{i,t} denote the state and outcome for unit i at time t. g(·) captures feedback from outcomes into future states. f(·) is the outcome mapping. Autocatalysis refers to cases where system outputs reinforce the processes that generated them.",
+    "citation": "Meehl, P. E. (1992). Theoretical risks and tabular asterisks: Sir Karl, Sir Ronald, and the slow progress of soft psychology.",
+    "type": "amplifier"
+  }
+
+]

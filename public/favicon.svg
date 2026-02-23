@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Challenge Explorer Favicon</title>
+  <desc id="desc">Stylized node diagram inside a rounded square.</desc>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0b0b0b" />
+  <path d="M18 44 L32 32 L46 42" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 32 L32 18" fill="none" stroke="#bfbfbf" stroke-width="4" stroke-linecap="round" />
+  <circle cx="32" cy="32" r="6" fill="#0b0b0b" stroke="#ffffff" stroke-width="3" />
+  <circle cx="18" cy="44" r="5" fill="#0b0b0b" stroke="#d6d6d6" stroke-width="3" />
+  <circle cx="46" cy="42" r="5" fill="#0b0b0b" stroke="#e8e8e8" stroke-width="3" />
+  <circle cx="32" cy="18" r="5" fill="#0b0b0b" stroke="#bfbfbf" stroke-width="3" />
+</svg>

@@ -1,0 +1,8 @@
+{
+  "id": "MIT1",
+  "name": "Random Sampling",
+  "formal_expression": "Pr(i ∈ S) = π_i > 0 for all i ∈ P;  E[\\hat{\\beta} | S] = \\beta under correct design",
+  "description": "Random sampling is a probability-based selection mechanism in which units from the target population are included in the realized sample according to known, nonzero inclusion probabilities. Under correct implementation, random sampling mitigates selection distortions by ensuring that the sample is statistically representative of the population in expectation. Within the causal pipeline, it primarily attenuates deviations from population observability by reducing systematic differences between the realized sample and the target population, though it does not eliminate finite-sample uncertainty or other upstream distortions.",
+  "notation": "P denotes the target population and S the realized sample. π_i is the inclusion probability for unit i. \\hat{\\beta} is the sample-based estimator of the average causal effect β. Pr(·) denotes probability and E[·] expectation.",
+  "type": "mitigator"
+}
